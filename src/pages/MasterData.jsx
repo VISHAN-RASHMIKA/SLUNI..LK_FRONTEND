@@ -3112,7 +3112,7 @@ const MasterData = () => {
               : `Add New ${activeTab.slice(0, -1)}`}
           </h3>
           <form onSubmit={handleSubmit}>
-            {/* Form fields for each entity type */}
+            {/* Form fields for each entity type  code section*/}
             {activeTab === "universities" && (
               <>
                 <div className="mb-4">
@@ -3924,7 +3924,8 @@ const MasterData = () => {
           }`}
           onClick={() => setActiveTab("tutors")}
         >
-          Tutor Applications
+          {/* Tutor Applications */}
+            Tutor Applications
         </button>
         <button
           className={`py-2 px-4 font-medium text-sm ${
